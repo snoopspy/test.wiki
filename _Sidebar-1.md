@@ -1,11 +1,4 @@
+
 Home
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
+##[page1] https://github.com/snoopspy/test/wiki/page1
+##[page2] https://github.com/snoopspy/test/wiki/page2
